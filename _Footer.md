@@ -1,0 +1,1 @@
+If you have any errors, [join the Ballsdex Developers server by clicking this blue text.](https://discord.com/invite/PKKhee4fvy)
