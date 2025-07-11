@@ -3,7 +3,7 @@
 
 ### [Installing third party packages](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Installing-third-party-packages) 
 
-### [Adding custom commands](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Some-custom-commands-you-may-like)
+### [Adding custom commands](https://github.com/ContestedWheel/EvalEvalEval-BD/wiki/Adding-custom-commands)
 
 # Evals
 
