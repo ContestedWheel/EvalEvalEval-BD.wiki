@@ -38,3 +38,6 @@ from ballsdex.core.models import BallInstance, DonationPolicy, Player, Trade, Tr
 ```py
 from ballsdex.core.models import BallInstance, DonationPolicy, Player, Trade, TradeObject, balls, Ball
 ```
+
+> [!TIP]
+> This can be done in any .py file, I just used cog.py in the balls folder as an example.
