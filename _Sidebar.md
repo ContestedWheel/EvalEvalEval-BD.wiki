@@ -7,5 +7,5 @@
 
 # Evals
 
-### [How to run eval commands on versions 2.25 and above](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/How-to-run-eval-commands-on-versions-2.25-and-above)
+### [How to run eval commands on versions 2.25 and above](https://github.com/ContestedWheel/EvalEvalEval-BD/wiki/How-to-run-eval-commands-on-versions-2.25-and-above)
 
