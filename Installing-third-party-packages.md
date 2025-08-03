@@ -94,6 +94,6 @@ If you would like to add your package here, ping me in the Ballsdex Developers S
 
 - [**Report**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/report): Allows users to report other users through the bot.
 
-- [**Rewards**(https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/rewards): Allows admins to distribute rewards through the bot. Very useful for things like giveaways and lost items.
+- [**Rewards**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/rewards): Allows admins to distribute rewards through the bot. Very useful for things like giveaways and lost items.
 
 - [**Racing**](https://github.com/jovial-merryment/Racing): A custom battle package which simulates a race instead of a fight to the death.
