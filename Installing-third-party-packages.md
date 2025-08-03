@@ -88,8 +88,6 @@ If you would like to add your package here, ping me in the Ballsdex Developers S
 
 - [**Crafting**](https://github.com/Mitoooooooopo/Crafting-package-BD): Allows you to craft 2 or more balls into a new ball. Crafting specials is supported in this package. Please read the instructions on how to get this package working correctly.
 
-- [**Gambling**](https://github.com/imtherealF1/ballsdex-cogs/tree/main/gambling): A three in one gambling package. Includes blackjack, slots, and roulette.
-
 - [**Merge**](https://github.com/XEN486/BallsDex-Packages/tree/main/packages/merge): Allows you to merge two balls together, which combines ATK and HP together along with the card art (card art gets split in half).
 
 - [**Report**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/report): Allows users to report other users through the bot.
