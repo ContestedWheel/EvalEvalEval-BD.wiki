@@ -88,7 +88,7 @@ If you would like to add your package here, ping me in the Ballsdex Developers S
 
 - [**Crafting**](https://github.com/Mitoooooooopo/Crafting-package-BD): Allows you to craft 2 or more balls into a new ball. Crafting specials is supported in this package. Please read the instructions on how to get this package working correctly.
 
-- [**Collector**](https://github.com/porcelainscars/Kisserdex-DiscordBot/tree/master/ballsdex/packages/collector): A basic collector package. Please read the [instructions](https://github.com/porcelainscars/Kisserdex-DiscordBot/blob/b9f6fa9500c68e76e576bc446c74ff57cd023fdd/ballsdex/packages/collector/cog.py#L28) on how to get this package working correctly.
+- [**Collector**](https://github.com/porcelainscars/Kisserdex-DiscordBot/tree/master/ballsdex/packages/collector): A basic collector package. Please read the [instructions](https://github.com/porcelainscars/Kisserdex-DiscordBot/blob/b9f6fa9500c68e76e576bc446c74ff57cd023fdd/ballsdex/packages/collector/cog.py#L28) on how to get this package working correctly. **(VERSIONS 2.22.0 AND ABOVE ONLY)**
 
 - [**Merge**](https://github.com/XEN486/BallsDex-Packages/tree/main/packages/merge): Allows you to merge two balls together, which combines ATK and HP together along with the card art (card art gets split in half).
 
