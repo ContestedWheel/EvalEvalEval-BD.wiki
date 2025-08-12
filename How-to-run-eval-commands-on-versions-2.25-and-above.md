@@ -6,6 +6,9 @@ You may notice that you cannot use the eval command when updating to Ballsdex ve
 > [!IMPORTANT]  
 > If you are on version 2.26.0 or above and try any eval that imports CountryBall by using `from ballsdex.packages.countryballs.countryball import CountryBall`, it will not work. This is because the spawner got reworked in 2.26.0 replacing the "CountryBall" class with "BallSpawnView" which is very different from the CountryBall class. You can either recode it yourself to work with BallSpawnView or you can ask someone else.
 
+> [!TIP]
+> If you are doing this on a new bot, I recommend you do this **before** building the bot. That way, the bot will be built along with the `--dev` argument.
+
 # Re-enabling the eval command
 
 1. Turn off your bot using `docker compose down` if you haven't already.
