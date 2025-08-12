@@ -22,3 +22,7 @@ If you didn't get what I did in the GIF, I scrolled all the way down in the file
 5. Save your changes and restart the bot using `docker compose restart`. Once the bot is back up, the command you added should appear.
 
 If the command doesn't show up, refresh your Discord by pressing `CTRL + R` on your keyboard (If you're on mobile, close the Discord app then open it again).
+
+# Importing
+
+Here used to be a tutorial for importing, but it confused too many people so I have decided to remove it. If you have any importing errors such as `NameError: name 'BallSpawnView' is not defined` then join the Ballsdex Developers server and go to the #coding channel. Either me or someone else will help you with importing stuff.
