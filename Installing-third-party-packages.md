@@ -4,7 +4,7 @@ Third party packages are packages that are not officially in Ballsdex and instea
 > As third party packages are not official and are made by the community, any errors relating to a package either leads to outdated code or editing something incorrectly. **Do not** go to the #help channel in the Ballsdex Developers server if you have an error with a package. Go to the #coding channel and put your issue there instead.
 
 > [!IMPORTANT]  
-> There might be extra steps you will need to do for some packages before it could work properly. This could range from changing lines in the code to adding new things in the code. Read the page of the package you are downloading to look for any extra steps you may have missed. If a package has different instructions (like adding migrations) then follow those instructions instead.
+> There might be extra steps you will need to do for some packages before it could work properly. This could range from changing lines in the code to adding new things in the code. Read the page of the package you are downloading to look for any extra steps you may have missed. If a package has different instructions (like adding migrations) then do steps 1-6 from this tutorial and then follow the instructions the package gives you.
 
 # Installing third party packages for version 2.22.0 and above
 
