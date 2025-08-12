@@ -40,6 +40,9 @@ Third party packages are packages that are not officially in Ballsdex and instea
 
 ![image](https://github.com/user-attachments/assets/9c59b013-7214-4e15-af8c-92d0ba9d7b23)
 
+> [!TIP] 
+> Packages will usually contain `cog.py` and `__init__.py`. If the package contains any other files (`xe_battle_lib.py` as an example), you can download them too unless told by the creator of the package what files are not needed to run the package. For example, you will not need `README.md` when downloading any package.
+
 9. Open your `config.yml` and scroll down to where it says `packages`.
 
 ![image](https://github.com/user-attachments/assets/20112a64-0d57-4f4b-9d3e-792d5606f1e7)
@@ -47,6 +50,20 @@ Third party packages are packages that are not officially in Ballsdex and instea
 10. Add `ballsdex.packages.packagenamehere`. Replace "packagenamehere" with the name of the package folder you added. For example, if my folder was named `battle`, I would put `ballsdex.packages.battle`.
 
 ![image](https://github.com/user-attachments/assets/6bccb27c-f12c-47b1-af46-d2cebd41686b)
+
+It should look like this after adding the package:
+```yaml
+# list of packages that will be loaded
+packages:
+  - ballsdex.packages.admin
+  - ballsdex.packages.balls
+  - ballsdex.packages.config
+  - ballsdex.packages.countryballs
+  - ballsdex.packages.info
+  - ballsdex.packages.players
+  - ballsdex.packages.trade
+  - ballsdex.packages.packagenamehere
+```
 
 11. Save your changes, then restart your bot using `docker compose restart`. 
 
