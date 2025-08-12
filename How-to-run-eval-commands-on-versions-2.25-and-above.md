@@ -34,6 +34,6 @@ If you don't know how to run the eval command, here is an example below:
 
 <img width="581" height="80" alt="image" src="https://github.com/user-attachments/assets/9d915caa-621c-470f-80c8-c9ccac1e7ea9" />
 
-Optionally, you can also put the code itself in [codeblock format](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline#h_01GY0DAKGXDEHE263BCAYEGFJA) to let you and other people read the code easier.
+Optionally, you can put the code itself in [codeblock format](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline#h_01GY0DAKGXDEHE263BCAYEGFJA) to let you and other people read the code easier.
 
 <img width="555" height="89" alt="image" src="https://github.com/user-attachments/assets/30a10755-1a17-4e63-a2a8-afe76e293c63" />
