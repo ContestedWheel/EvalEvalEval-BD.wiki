@@ -25,4 +25,4 @@ If the command doesn't show up, refresh your Discord by pressing `CTRL + R` on y
 
 # Importing
 
-Here used to be a tutorial for importing, but it confused too many people so I have decided to remove it. If you have any importing errors such as `NameError: name 'BallSpawnView' is not defined` then join the Ballsdex Developers server and go to the #coding channel. Either me or someone else will help you with importing stuff.
+Here used to be a tutorial for importing, but it confused too many people so I have decided to remove it. If you have any importing errors such as `NameError: name 'BallSpawnView' is not defined` then join the Ballsdex Developers server and go to the #3rd-party-support channel. Either me or someone else will help you with importing stuff.
