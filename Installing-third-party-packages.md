@@ -1,7 +1,7 @@
 Third party packages are packages that are not officially in Ballsdex and instead created by the community. Most common examples of third party packages are boss or battle. We will learn how to add them to our bot in this tutorial.
 
 > [!IMPORTANT]  
-> As third party packages are not official and are made by the community, any errors relating to a package either leads to outdated code or editing something incorrectly. **Do not** go to the #help channel in the Ballsdex Developers server if you have an error with a package. Go to the #coding channel and put your issue there instead.
+> As third party packages are not official and are made by the community, any errors relating to a package either leads to outdated code or editing something incorrectly. **Do not** go to the #help or #coding channel in the Ballsdex Developers server if you have an error with a package. Go to the #3rd-party-support channel and put your issue there instead.
 
 > [!IMPORTANT]  
 > There might be extra steps you will need to do for some packages before it could work properly. This could range from changing lines in the code to adding new things in the code. Read the page of the package you are downloading to look for any extra steps you may have missed. If a package has different instructions (like adding migrations) then do steps 1-6 from this tutorial and then follow the instructions the package gives you.
