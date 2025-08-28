@@ -93,7 +93,7 @@ As packages get updated every now and then, I cannot put them directly in this r
 
 If you would like to add your package here, ping me in the Ballsdex Developers Server (ihailthenight1234).
 
-> [NOTE]
+> [!NOTE]
 > The battle package will be replaced with "CBattle" when it releases. CBattle is a battle package that is highly customizable, made by two very well known creators in the community, and looks very promising.
 
 - [**Art**](https://github.com/Dotsian/Art-BD-Package): Allows you to accept or decline artwork suggestions through the bot.
