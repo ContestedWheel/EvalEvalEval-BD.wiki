@@ -100,7 +100,7 @@ If you would like to add your package here, ping me in the Ballsdex Developers S
 
 - [**Achievement**](https://github.com/Mitoooooooopo/Achievement-BD): Allows you to make achievements for players to claim. You will have to give the reward yourself, the package does not do it for you. Please read the instructions on how to get this package working correctly.
 
-- [**Battle**](https://github.com/XEN486/BallsDex-Packages/tree/main/packages): A basic battle package. Does not come with abilities coded.
+- [**Battle**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/battle): A basic battle package. Does not come with abilities coded.
 
 - [**Boss**](https://github.com/MoOfficial0000/BossPackageBD): A basic boss package. Please read the [instructions](https://github.com/MoOfficial0000/BossPackageBD/blob/c9bd39db8661346abc9c74c1cfdb41122fca7d11/boss/cog.py#L40) on how to get this package working correctly.
 
