@@ -104,13 +104,9 @@ If you would like to add your package here, ping me in the Ballsdex Developers S
 
 - [**Betting**](https://github.com/cakcja/Custom-cogs): A basic betting/gambling package.
 
-- [**Boss**](https://github.com/MoOfficial0000/BossPackageBD): A basic boss package. Please read the [instructions](https://github.com/MoOfficial0000/BossPackageBD/blob/c9bd39db8661346abc9c74c1cfdb41122fca7d11/boss/cog.py#L40) on how to get this package working correctly.
-
 - [**Broadcast**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/broadcast): Allows you to make a broadcast across all servers.
 
 - [**Crafting**](https://github.com/Mitoooooooopo/Crafting-package-BD): Allows you to craft 2 or more balls into a new ball. Crafting specials is supported in this package. Please read the instructions on how to get this package working correctly.
-
-- [**Collector**](https://github.com/MoOfficial0000/CCPackageBD): A basic collector package. Please read the [instructions](https://github.com/MoOfficial0000/CCPackageBD/blob/main/collector/cog.py) on how to get this package working correctly. **(VERSIONS 2.22.0 AND ABOVE ONLY)**
 
 - [**Merge**](https://github.com/XEN486/BallsDex-Packages/tree/main/packages/merge): Allows you to merge two balls together, which combines ATK and HP together along with the card art (card art gets split in half).
 
