@@ -1,7 +1,12 @@
+
 > [!IMPORTANT]
 > Further testing by me shows that this will work **only** if you have the emojis in the server and not in the application itself. If you are able to migrate your emojis back to servers or you already have emojis in the server, ignore this message and follow the tutorial.
 
-# Adding emojis in the catch message for versions 2.28.0 and above
+# Adding emojis in the catch message for versions 2.29.5 and above
+
+The tag `{emoji}` can now be added to your custom catch messages, making this tutorial no longer needed for 2.29.5 and above.
+
+# Adding emojis in the catch message for versions 2.29.4 and below
 
 1. Open your bot folder and go to `ballsdex/packages/countryballs`. The directory should look like this:
 
