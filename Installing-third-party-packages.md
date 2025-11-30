@@ -91,7 +91,7 @@ PACKAGES = ["config", "players", "countryballs", "info", "admin", "trade", "ball
 
 As packages get updated every now and then, I cannot put them directly in this repo. What I can do though is provide links for them and let you see them on your own. These packages are listed in alphabetical order and can be accessed by clicking the name of the package highlighted in blue.
 
-If you would like to add your package here, ping me in the Ballsdex Developers Server (metal2dacoree).
+If you would like to add your package here, ping me in the Ballsdex Developers Server (metal2dacore).
 
 **!! = Not being actively maintained**
 
