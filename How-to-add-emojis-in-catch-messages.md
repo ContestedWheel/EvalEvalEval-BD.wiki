@@ -41,7 +41,7 @@ This will reload the countryballs package, then it will reload the config file t
 # Adding emojis in the catch message for versions 2.26.0-2.27.0
 
 > [!WARNING]  
-> This has not been tested yet by me. If anyone would like to test this with the versions mentioned, feel free to do so and then ping me in the Ballsdex Developers server with the results (tag is ihailthenight1234)
+> This has not been tested yet by me. If anyone would like to test this with the versions mentioned, feel free to do so and then ping me in the Ballsdex Developers server with the results (tag is metal2dacore)
 
 1. Open your bot folder and go to `ballsdex/packages/countryballs`. The directory should look like this:
 
