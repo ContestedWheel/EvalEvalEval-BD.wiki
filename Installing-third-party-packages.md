@@ -91,24 +91,28 @@ PACKAGES = ["config", "players", "countryballs", "info", "admin", "trade", "ball
 
 As packages get updated every now and then, I cannot put them directly in this repo. What I can do though is provide links for them and let you see them on your own. These packages are listed in alphabetical order and can be accessed by clicking the name of the package highlighted in blue.
 
-If you would like to add your package here, ping me in the Ballsdex Developers Server (ihailthenight1234).
+If you would like to add your package here, ping me in the Ballsdex Developers Server (metal2dacoree).
+
+**!! = Not being actively maintained**
 
 > [!NOTE]
 > The battle package will be replaced with "CBattle" when it releases. CBattle is a battle package that is highly customizable, made by two very well known creators in the community, and looks very promising.
 
 - [**Art**](https://github.com/Dotsian/Art-BD-Package): Allows you to accept or decline artwork suggestions through the bot.
 
-- [**Achievement**](https://github.com/Mitoooooooopo/Achievement-BD): Allows you to make achievements for players to claim. You will have to give the reward yourself, the package does not do it for you. Please read the instructions on how to get this package working correctly.
+- [**(!!) Achievement**](https://github.com/Mitoooooooopo/Achievement-BD): Allows you to make achievements for players to claim. You will have to give the reward yourself, the package does not do it for you. Please read the instructions on how to get this package working correctly.
 
 - [**Battle**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/battle): A basic battle package. Does not come with abilities coded.
 
-- [**Betting**](https://github.com/cakcja/Custom-cogs): A basic betting/gambling package.
+- [**Betting**](https://github.com/Paquetaa/Ballsdex-cogs/tree/main/bet): A basic betting/gambling package.
 
 - [**Broadcast**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/broadcast): Allows you to make a broadcast across all servers.
 
-- [**Crafting**](https://github.com/Mitoooooooopo/Crafting-package-BD): Allows you to craft 2 or more balls into a new ball. Crafting specials is supported in this package. Please read the instructions on how to get this package working correctly.
+- [**(!!) Crafting**](https://github.com/Mitoooooooopo/Crafting-package-BD): Allows you to craft 2 or more balls into a new ball. Crafting specials is supported in this package. Please read the instructions on how to get this package working correctly.
 
 - [**Merge**](https://github.com/XEN486/BallsDex-Packages/tree/main/packages/merge): Allows you to merge two balls together, which combines ATK and HP together along with the card art (card art gets split in half).
+
+- [**Pickpocketing**](https://github.com/Paquetaa/Ballsdex-cogs/tree/main/picks): Adds a balance/pickpocketing system, along with gambling, daily, and weekly commands.
 
 - [**Report**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/report): Allows users to report other users through the bot.
 
