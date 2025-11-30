@@ -104,7 +104,7 @@ If you would like to add your package here, ping me in the Ballsdex Developers S
 
 - [**Battle**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/battle): A basic battle package. Does not come with abilities coded.
 
-- [**Betting**](https://github.com/Paquetaa/Ballsdex-cogs/tree/main/bet): A basic betting/gambling package.
+- [**Betting**](https://github.com/Paquetaa/Ballsdex-cogs/tree/main/bet): A basic betting package. **Look at the README file before you report any issues with this package.**
 
 - [**Broadcast**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/broadcast): Allows you to make a broadcast across all servers.
 
@@ -112,7 +112,7 @@ If you would like to add your package here, ping me in the Ballsdex Developers S
 
 - [**Merge**](https://github.com/XEN486/BallsDex-Packages/tree/main/packages/merge): Allows you to merge two balls together, which combines ATK and HP together along with the card art (card art gets split in half).
 
-- [**Pickpocketing**](https://github.com/Paquetaa/Ballsdex-cogs/tree/main/picks): Adds a balance/pickpocketing system, along with gambling, daily, and weekly commands.
+- [**Pickpocketing**](https://github.com/Paquetaa/Ballsdex-cogs/tree/main/picks): Adds a balance/pickpocketing system, along with gambling, daily, and weekly commands. **Look at the README file before you report any issues with this package.**
 
 - [**Report**](https://github.com/Ray-Hsueh/Ballsdex-Rays-Packages/tree/main/report): Allows users to report other users through the bot.
 
